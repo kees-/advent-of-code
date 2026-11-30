@@ -1,0 +1,14 @@
+(ns aoc.YEAR.day-DAY
+  (:require [aoc.util :as util]))
+
+(defonce input (util/get-input YEAR DAY))
+
+(def part1
+  )
+
+(def part2
+  )
+
+(comment
+  part1
+  part2)

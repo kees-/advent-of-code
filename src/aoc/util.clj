@@ -18,6 +18,7 @@
         url (format "https://adventofcode.com/%s/day/%s/input" year day)]
     (when-not (.exists (io/file file))
       (println "Attempting to grab input from adventofcode.com...")
+      (io/make-parents file)
       (->> (http/get url
                      {:headers {"Cookie" cookie}})
            :body
