@@ -8,7 +8,7 @@
 
 ;; ========== SITE-SPECIFIC ====================================================
 ;; session=...
-(def cookie
+(def ^:private cookie
   (slurp "assets/token"))
 
 (defn get-input

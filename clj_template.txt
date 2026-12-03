@@ -3,11 +3,9 @@
 
 (defonce input (util/get-input YEAR DAY))
 
-(def part1
-  )
+(def part1)
 
-(def part2
-  )
+(def part2)
 
 (comment
   part1
